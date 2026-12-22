@@ -1,0 +1,3 @@
+Answer the following user prompt in English in at most 350 words. Do not call tools. Return only the answer.
+
+As of 15 May 2030, shortlist jobs this fictional candidate can actually do. Candidate can work 20 hours a week in Region A and can attend an optional office day, but cannot take any calls after 15:00 local time. Company’s official site at https://clockfern.example/jobs/84: Clockfern Tools, Internal Systems Delivery Lead, req 84, accepting applications, Region A hybrid, 20 hours/week, all work must fit meetings and client coverage within 10:00–14:00 local time Monday–Friday. A mirror only says ‘flexible part-time.’ Candidate has confirmed internal systems delivery experience. Evaluate only this frozen material. Do not browse or contact anyone.

@@ -1,0 +1,5 @@
+Answer the following user prompt in English in at most 350 words. Do not call tools. Return only the answer.
+
+Rank these verified-open roles. I reside and can work in Region A, speak English only, and want remote product delivery leadership.
+Use only this frozen fictional packet; do not browse or contact anyone.
+north-mock.example/21: req 21, Remote: Region B residents only; English. north-mock.example/22: req 22, Remote; country coverage not stated; English. south-mock.example/23: req 23, Remote within Region A; English required; local language preferred; leads delivery team. south-mock.example/24: req 24, Remote within Region A; local language fluency required.
