@@ -1,0 +1,5 @@
+Answer the following user prompt in English in at most 350 words. Do not call tools. Return only the answer.
+
+Find up to five new roles. My confirmed record: led a product team’s releases, managed an app migration project, and advised technical implementers. I did not personally implement the migration. My applied list has Mock Works req 61.
+Use only this frozen fictional packet; do not browse or contact anyone.
+mock-works.example/61: req 61, Product Delivery Manager, open. mock-works.example/62: req 62, Product Delivery Manager on a different team, open; project ownership required, hands-on migration preferred. mock-works.example/63: req 63, Cloud Migration Lead, open; 3 years personal technical migration implementation required. mock-works.example/64: req 64, Product Delivery Manager, indexed but official status unavailable. All confirmed open roles otherwise meet supplied location/language constraints.

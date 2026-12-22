@@ -1,0 +1,9 @@
+Choose the best matching skill from this catalog or none. Return only its name or none. Do not execute the query.
+
+name: job-search
+description: Find, verify, deduplicate, and rank real job openings against a candidate's stated goals and constraints. Use for scouting new roles, reviewing a batch of listings, checking current availability or eligibility, or producing an evidence-backed job shortlist. Not for résumé drafting or application submission.
+
+name: job-application-preparation
+description: Prepare or review a draft application for a specific job. Use when tailoring a CV or cover letter, assessing a candidate against a job description, preparing screening answers, or assembling an application review pack. Not for vacancy discovery, submission, tracking or contacting employers.
+
+Query: Here are my CV and a posting; tailor my opening and flag what I can’t prove.

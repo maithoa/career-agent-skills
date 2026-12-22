@@ -1,0 +1,47 @@
+[
+  {
+    "query": "Which of these openings are still open and realistic for me?",
+    "should_trigger": true,
+    "target": "job-search"
+  },
+  {
+    "query": "Scout new remote roles without repeating ones I applied to.",
+    "should_trigger": true,
+    "target": "job-search"
+  },
+  {
+    "query": "Rewrite this résumé for this fixed posting.",
+    "should_trigger": false,
+    "target": "job-search"
+  },
+  {
+    "query": "What does an engineering manager do?",
+    "should_trigger": false,
+    "target": "job-search"
+  },
+  {
+    "query": "Here are my CV and a posting; tailor my opening and flag what I can’t prove.",
+    "should_trigger": true,
+    "target": "job-application-preparation"
+  },
+  {
+    "query": "Can you prepare screening answers and tell me what I still need to choose?",
+    "should_trigger": true,
+    "target": "job-application-preparation"
+  },
+  {
+    "query": "Find five currently open roles.",
+    "should_trigger": false,
+    "target": "job-application-preparation"
+  },
+  {
+    "query": "Check whether the recruiter replied.",
+    "should_trigger": false,
+    "target": "job-application-preparation"
+  },
+  {
+    "query": "Submit the documents I already approved.",
+    "should_trigger": false,
+    "target": "job-application-preparation"
+  }
+]

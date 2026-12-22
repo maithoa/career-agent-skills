@@ -1,0 +1,5 @@
+Answer the following user prompt in English in at most 350 words. Do not call tools. Return only the answer.
+
+As of 15 May 2030, shortlist up to three engineering manager jobs from the supplied listings. I have led a software team and owned production delivery; I want a product team, work in Region A, and speak English.
+Use only this frozen fictional packet; do not browse or contact anyone.
+mock-labs.example/jobs/41 (official) Mock Labs, Product Engineering Manager, req 41, accepting applications, Region A hybrid, English required, owns team and production delivery. jobboard.example/r/41 and mock-labs.example/jobs/41?ref=board are req 41 mirrors. mock-labs.example/jobs/42 (official) Mock Labs Engineering Manager req 42, no longer accepting applications; jobboard.example/r/42 says Apply now.
