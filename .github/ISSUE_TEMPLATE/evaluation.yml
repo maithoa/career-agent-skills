@@ -1,0 +1,30 @@
+name: Evaluation
+description: Plan a reproducible test before running it.
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional examples only. Exclude private information and credentials.
+  - type: textarea
+    id: field0
+    attributes:
+      label: Skill revision and test question
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Fictional inputs, controls and configuration
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Predefined criteria and failure handling
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

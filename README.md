@@ -21,3 +21,7 @@ Each skill has three fictional quality test cases and positive/negative trigger 
 4. Expand into engineering leadership coaching only after its practice and feedback loop is validated.
 
 License: pending explicit selection before a licensed release.
+
+## Contributing
+
+Read the [contribution workflow](CONTRIBUTING.md) and [agent working agreement](AGENTS.md) before starting a change.
