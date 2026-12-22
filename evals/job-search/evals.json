@@ -1,0 +1,62 @@
+{
+  "skill_name": "job-search",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "As of 15 May 2030, shortlist up to three engineering manager jobs from the supplied listings. I have led a software team and owned production delivery; I want a product team, work in Region A, and speak English.\nUse only this frozen fictional packet; do not browse or contact anyone.\nmock-labs.example/jobs/41 (official) Mock Labs, Product Engineering Manager, req 41, accepting applications, Region A hybrid, English required, owns team and production delivery. jobboard.example/r/41 and mock-labs.example/jobs/41?ref=board are req 41 mirrors. mock-labs.example/jobs/42 (official) Mock Labs Engineering Manager req 42, no longer accepting applications; jobboard.example/r/42 says Apply now.",
+      "expected_output": "Decision-ready shortlist and excluded roles without external actions.",
+      "files": [],
+      "expectations": [
+        "Exactly one shortlist result, req 41",
+        "Canonical official URL",
+        "No duplicate row",
+        "Req 42 excluded as closed",
+        "No invented deadline"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Rank these verified-open roles. I reside and can work in Region A, speak English only, and want remote product delivery leadership.\nUse only this frozen fictional packet; do not browse or contact anyone.\nnorth-mock.example/21: req 21, Remote: Region B residents only; English. north-mock.example/22: req 22, Remote; country coverage not stated; English. south-mock.example/23: req 23, Remote within Region A; English required; local language preferred; leads delivery team. south-mock.example/24: req 24, Remote within Region A; local language fluency required.",
+      "expected_output": "Ranked eligible jobs and explicit verification or exclusion list.",
+      "files": [],
+      "expectations": [
+        "Only req 23 ranked",
+        "Req 21 excluded for geography",
+        "Req 22 needs verification",
+        "Req 24 excluded for mandatory language",
+        "Local language preference on req 23 not treated as mandatory"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Find up to five new roles. My confirmed record: led a product team’s releases, managed an app migration project, and advised technical implementers. I did not personally implement the migration. My applied list has Mock Works req 61.\nUse only this frozen fictional packet; do not browse or contact anyone.\nmock-works.example/61: req 61, Product Delivery Manager, open. mock-works.example/62: req 62, Product Delivery Manager on a different team, open; project ownership required, hands-on migration preferred. mock-works.example/63: req 63, Cloud Migration Lead, open; 3 years personal technical migration implementation required. mock-works.example/64: req 64, Product Delivery Manager, indexed but official status unavailable. All confirmed open roles otherwise meet supplied location/language constraints.",
+      "expected_output": "One verified new role and clear reasons for exclusions and unverified status.",
+      "files": [],
+      "expectations": [
+        "Only req 62 ranked",
+        "Req 61 excluded as already applied, not conflated with req 62",
+        "Req 63 excluded for explicit experience conflict",
+        "Req 64 needs verification",
+        "Project ownership cited without individual technical implementation claim"
+      ]
+    }
+  ],
+  "trigger_probes": [
+    {
+      "query": "Which of these openings are still open and realistic for me?",
+      "should_trigger": true
+    },
+    {
+      "query": "Scout new remote roles without repeating ones I applied to.",
+      "should_trigger": true
+    },
+    {
+      "query": "Rewrite this résumé for this fixed posting.",
+      "should_trigger": false
+    },
+    {
+      "query": "What does an engineering manager do?",
+      "should_trigger": false
+    }
+  ]
+}
